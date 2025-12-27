@@ -1,0 +1,1091 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m-----------------< [0;36mcom.examly.springapp:SpringBootEmp[0;1m >-----------------[m
+[[1;34mINFO[m] [1mBuilding SpringBootEmp 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;33mWARNING[m] The artifact mysql:mysql-connector-java:jar:8.0.32 has been relocated to com.mysql:mysql-connector-j:jar:8.0.32
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.0:resources[m [1m(default-resources)[m @ [36mSpringBootEmp[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource
+[[1;34mINFO[m] Copying 0 resource
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.10.1:compile[m [1m(default-compile)[m @ [36mSpringBootEmp[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.0:testResources[m [1m(default-testResources)[m @ [36mSpringBootEmp[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/coder/project/workspace/springapp/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.10.1:testCompile[m [1m(default-testCompile)[m @ [36mSpringBootEmp[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.0.0-M5:test[m [1m(default-test)[m @ [36mSpringBootEmp[0;1m ---[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running com.examly.springapp.[1mSpringappApplicationTests[m
+15:01:49.265 [main] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Neither @ContextConfiguration nor @ContextHierarchy found for test class [SpringappApplicationTests]: using SpringBootContextLoader
+15:01:49.269 [main] DEBUG org.springframework.test.context.support.AbstractContextLoader - Could not detect default resource locations for test class [com.examly.springapp.SpringappApplicationTests]: no resource found for suffixes {-context.xml, Context.groovy}.
+15:01:49.269 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.examly.springapp.SpringappApplicationTests]: SpringappApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:01:49.316 [main] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using ContextCustomizers for test class [SpringappApplicationTests]: [ImportsContextCustomizer, ExcludeFilterContextCustomizer, DuplicateJsonObjectContextCustomizer, MockitoContextCustomizer, TestRestTemplateContextCustomizer, DisableObservabilityContextCustomizer, PropertyMappingContextCustomizer, Customizer]
+15:01:49.391 [main] DEBUG org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider - Identified candidate component class: file [/home/coder/project/workspace/springapp/target/classes/com/examly/springapp/SpringappApplication.class]
+15:01:49.392 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.examly.springapp.SpringappApplication for test class com.examly.springapp.SpringappApplicationTests
+15:01:49.485 [main] DEBUG org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Using TestExecutionListeners for test class [SpringappApplicationTests]: [ServletTestExecutionListener, DirtiesContextBeforeModesTestExecutionListener, ApplicationEventsTestExecutionListener, MockitoTestExecutionListener, DependencyInjectionTestExecutionListener, DirtiesContextTestExecutionListener, TransactionalTestExecutionListener, SqlScriptsTestExecutionListener, EventPublishingTestExecutionListener, ResetMocksTestExecutionListener, RestDocsTestExecutionListener, MockRestServiceServerResetTestExecutionListener, MockMvcPrintOnlyOnFailureTestExecutionListener, WebDriverTestExecutionListener, MockWebServiceServerTestExecutionListener]
+15:01:49.486 [main] DEBUG org.springframework.test.context.support.AbstractDirtiesContextTestExecutionListener - Before test class: class [SpringappApplicationTests], class annotated with @DirtiesContext [false] with mode [null]
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.0.1)
+
+2025-12-18T15:01:49.802Z  INFO 3807 --- [           main] c.e.springapp.SpringappApplicationTests  : Starting SpringappApplicationTests using Java 17.0.17 with PID 3807 (started by coder in /home/coder/project/workspace/springapp)
+2025-12-18T15:01:49.804Z  INFO 3807 --- [           main] c.e.springapp.SpringappApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2025-12-18T15:01:50.522Z  INFO 3807 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-18T15:01:50.589Z  INFO 3807 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 55 ms. Found 5 JPA repository interfaces.
+2025-12-18T15:01:51.019Z  INFO 3807 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-18T15:01:51.056Z  INFO 3807 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.1.6.Final
+2025-12-18T15:01:51.187Z  WARN 3807 --- [           main] org.hibernate.orm.deprecation            : HHH90000021: Encountered deprecated setting [javax.persistence.sharedCache.mode], use [jakarta.persistence.sharedCache.mode] instead
+2025-12-18T15:01:51.291Z  INFO 3807 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-18T15:01:51.534Z  INFO 3807 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@60b1ff3b
+2025-12-18T15:01:51.543Z  INFO 3807 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-18T15:01:51.560Z  INFO 3807 --- [           main] SQL dialect                              : HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+2025-12-18T15:01:51.560Z  WARN 3807 --- [           main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+Hibernate: drop table if exists comment
+Hibernate: drop table if exists department
+Hibernate: drop table if exists grievance
+Hibernate: drop table if exists grievance_category
+Hibernate: drop table if exists user
+Hibernate: create table comment (id bigint not null, message varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table department (id bigint not null, department_name varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table grievance (id bigint not null, description varchar(255), status varchar(255), title varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table grievance_category (id bigint not null, category_name varchar(255), primary key (id)) engine=InnoDB
+Hibernate: create table user (id bigint not null, email varchar(255), name varchar(255), role varchar(255), primary key (id)) engine=InnoDB
+2025-12-18T15:01:53.088Z  INFO 3807 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-12-18T15:01:53.098Z  INFO 3807 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-18T15:01:53.504Z  WARN 3807 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-18T15:01:54.007Z  INFO 3807 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-12-18T15:01:54.007Z  INFO 3807 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-12-18T15:01:54.010Z  INFO 3807 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-12-18T15:01:54.029Z  INFO 3807 --- [           main] c.e.springapp.SpringappApplicationTests  : Started SpringappApplicationTests in 4.506 seconds (process running for 5.708)
+Hibernate: select g1_0.id,g1_0.description,g1_0.status,g1_0.title from grievance g1_0
+Hibernate: select g1_0.id,g1_0.description,g1_0.status,g1_0.title from grievance g1_0 where g1_0.id=?
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/departments
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Accept:"application/json", Content-Length:"107"]
+             Body = { "departmentName": "Water Department", "contactEmail": "water@example.com", "contactPhone": "9876543210" }
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments/1
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /api/departments/1
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Accept:"application/json", Content-Length:"126"]
+             Body = {"departmentName": "Water & Sanitation Department", "contactEmail": "updated.water@example.com", "contactPhone": "9999999999"}
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments/page/0/5
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments/page/1/10
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments/page/0/5
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments/page/0/5
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments/page/0/5
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/departments/page/0/5
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/users
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Accept:"application/json", Content-Length:"168"]
+             Body = { "username": "test_user", "email": "test@example.com", "password": "password123", "role": "CITIZEN", "phoneNumber": "1234567890", "department": { "departmentId": 1 } }
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/users
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/users/1
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /api/users/1
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Accept:"application/json", Content-Length:"120"]
+             Body = { "username": "updated_test_user", "email": "updated_test@example.com", "role": "OFFICER", "phoneNumber": "9999999999" }
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/departments
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Accept:"application/json", Content-Length:"107"]
+             Body = { "departmentName": "Water Department", "contactEmail": "water@example.com", "contactPhone": "9876543210" }
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/grievance-categories
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/grievance-categories/1
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /api/grievance-categories/1
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Accept:"application/json", Content-Length:"107"]
+             Body = { "categoryName": "Updated Water Issues", "description": "Updated description for water related problems" }
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/grievance-categories
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"142"]
+             Body = { "categoryName": "Electricity Power Outage", "description": "Issues related to electricity power cuts", "department": { "departmentId": 1 } }
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/comments
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/comments/1
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /api/comments/1
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Accept:"application/json", Content-Length:"85"]
+             Body = { "content": "Updated comment: We are investigating this issue", "isInternal": true }
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[[1;31mERROR[m] [1;31mTests [0;1mrun: [0;1m79[m, [1;31mFailures: [0;1;31m38[m, [1;31mErrors: [0;1;31m1[m, Skipped: 0, Time elapsed: 5.917 s[1;31m <<< FAILURE![m - in com.examly.springapp.[1mSpringappApplicationTests[m
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day7_test_UserController_Has_PathVariable  Time elapsed: 0.006 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable annotation found in any method parameter of UserController ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_UserController_Has_PathVariable(SpringappApplicationTests.java:510)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day7_test_DepartmentController_Has_PathVariable  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: ❌ No @PathVariable found in any method parameter of DepartmentController ==> expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day7_test_DepartmentController_Has_PathVariable(SpringappApplicationTests.java:628)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_UserService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_UserService_File_Exists(SpringappApplicationTests.java:677)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_DepartmentService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_DepartmentService_File_Exists(SpringappApplicationTests.java:683)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceService_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceService_File_Exists(SpringappApplicationTests.java:689)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceCategoryService_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceCategoryService_File_Exists(SpringappApplicationTests.java:695)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_CommentService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_CommentService_File_Exists(SpringappApplicationTests.java:701)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_UserServiceImpl_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_UserServiceImpl_File_Exists(SpringappApplicationTests.java:707)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_DepartmentServiceImpl_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_DepartmentServiceImpl_File_Exists(SpringappApplicationTests.java:713)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceServiceImpl_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceServiceImpl_File_Exists(SpringappApplicationTests.java:719)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceCategoryServiceImpl_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_GrievanceCategoryServiceImpl_File_Exists(SpringappApplicationTests.java:725)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_test_CommentServiceImpl_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day8_test_CommentServiceImpl_File_Exists(SpringappApplicationTests.java:731)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_testAddDepartment  Time elapsed: 0.01 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<201> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day8_testAddDepartment(SpringappApplicationTests.java:747)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_testGetAllDepartments  Time elapsed: 0.006 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day8_testGetAllDepartments(SpringappApplicationTests.java:759)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_testGetDepartmentById  Time elapsed: 0.012 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day8_testGetDepartmentById(SpringappApplicationTests.java:770)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day8_testUpdateDepartment  Time elapsed: 0.006 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day8_testUpdateDepartment(SpringappApplicationTests.java:789)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied  Time elapsed: 0.01 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied(SpringappApplicationTests.java:803)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageSizeApplied(SpringappApplicationTests.java:815)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day9_testPagination_SortingPresent  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_SortingPresent(SpringappApplicationTests.java:827)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayExists  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayExists(SpringappApplicationTests.java:842)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists  Time elapsed: 0.004 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists(SpringappApplicationTests.java:854)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists(SpringappApplicationTests.java:866)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testAddUser  Time elapsed: 0.006 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<201> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testAddUser(SpringappApplicationTests.java:889)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testGetAllUsers  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllUsers(SpringappApplicationTests.java:902)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testGetUserById  Time elapsed: 0.006 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testGetUserById(SpringappApplicationTests.java:913)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testUpdateUser  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateUser(SpringappApplicationTests.java:935)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testAddGrievanceCategory  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<201> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testAddGrievanceCategory(SpringappApplicationTests.java:961)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testGetAllGrievanceCategories  Time elapsed: 0.032 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllGrievanceCategories(SpringappApplicationTests.java:985)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testGetGrievanceCategoryById  Time elapsed: 0.006 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testGetGrievanceCategoryById(SpringappApplicationTests.java:996)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day10_testUpdateGrievanceCategory  Time elapsed: 0.006 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateGrievanceCategory(SpringappApplicationTests.java:1014)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day11_testSearchGrievanceCategories  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<201> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day11_testSearchGrievanceCategories(SpringappApplicationTests.java:1033)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day12_testAddComment  Time elapsed: 0.032 s  <<< ERROR!
+jakarta.servlet.ServletException: Request processing failed: org.springframework.orm.jpa.JpaSystemException: ids for this class must be manually assigned before calling save(): com.examly.springapp.model.Grievance
+	at com.examly.springapp.SpringappApplicationTests.Day12_testAddComment(SpringappApplicationTests.java:1058)
+Caused by: org.springframework.orm.jpa.JpaSystemException: ids for this class must be manually assigned before calling save(): com.examly.springapp.model.Grievance
+	at com.examly.springapp.SpringappApplicationTests.Day12_testAddComment(SpringappApplicationTests.java:1058)
+Caused by: org.hibernate.id.IdentifierGenerationException: ids for this class must be manually assigned before calling save(): com.examly.springapp.model.Grievance
+	at com.examly.springapp.SpringappApplicationTests.Day12_testAddComment(SpringappApplicationTests.java:1058)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day12_testGetAllComments  Time elapsed: 0.007 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetAllComments(SpringappApplicationTests.java:1087)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day12_testGetCommentById  Time elapsed: 0.007 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetCommentById(SpringappApplicationTests.java:1098)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day12_testUpdateComment  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testUpdateComment(SpringappApplicationTests.java:1116)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists(SpringappApplicationTests.java:1127)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists(SpringappApplicationTests.java:1135)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day14test_configuartion_Directory_Exists(SpringappApplicationTests.java:1142)
+
+[[1;31mERROR[m] com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists(SpringappApplicationTests.java:1149)
+
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mFailures: [m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testAddGrievanceCategory:961 Status expected:<201> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testAddUser:889 Status expected:<201> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testGetAllGrievanceCategories:985 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testGetAllUsers:902 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testGetGrievanceCategoryById:996 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testGetUserById:913 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testUpdateGrievanceCategory:1014 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day10_testUpdateUser:935 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day11_testSearchGrievanceCategories:1033 Status expected:<201> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day12_testGetAllComments:1087 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day12_testGetCommentById:1098 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day12_testUpdateComment:1116 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day13_test_GloabalEception_File_Exists:1135 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day13_test_execption_Directory_Exists:1127 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day14test_configuartion_Directory_Exists:1142 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day15_testAOPLogFileExists:1149 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day7_test_DepartmentController_Has_PathVariable:628 ❌ No @PathVariable found in any method parameter of DepartmentController ==> expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day7_test_UserController_Has_PathVariable:510 ❌ No @PathVariable annotation found in any method parameter of UserController ==> expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_testAddDepartment:747 Status expected:<201> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_testGetAllDepartments:759 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_testGetDepartmentById:770 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_testUpdateDepartment:789 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_CommentServiceImpl_File_Exists:731 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_CommentService_File_Exists:701 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_DepartmentServiceImpl_File_Exists:713 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_DepartmentService_File_Exists:683 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_GrievanceCategoryServiceImpl_File_Exists:725 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_GrievanceCategoryService_File_Exists:695 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_GrievanceServiceImpl_File_Exists:719 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_GrievanceService_File_Exists:689 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_UserServiceImpl_File_Exists:707 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day8_test_UserService_File_Exists:677 expected: <true> but was: <false>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day9_testPagination_ContentArrayExists:842 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day9_testPagination_PageNumberApplied:803 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day9_testPagination_PageSizeApplied:815 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day9_testPagination_SortingPresent:827 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day9_testPagination_TotalElementsExists:854 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day9_testPagination_TotalPagesExists:866 Status expected:<200> but was:<404>[m
+[[1;31mERROR[m] [1;31mErrors: [m
+[[1;31mERROR[m] [1;31m  SpringappApplicationTests.Day12_testAddComment:1058 » Servlet Request processi...[m
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mTests run: 79, Failures: 38, Errors: 1, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  8.149 s
+[[1;34mINFO[m] Finished at: 2025-12-18T15:01:55Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:3.0.0-M5:test[m [1m(default-test)[m on project [36mSpringBootEmp[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /home/coder/project/workspace/springapp/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] [1;31mPlease refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
